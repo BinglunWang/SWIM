@@ -31,6 +31,9 @@ a { color: var(--pub-link); }
   font-size: 3rem; font-weight: 600; line-height: 1.125; color: var(--pub-ink);
   margin: 0 0 1.5rem; text-wrap: balance;
 }
+.publication-status { margin: 0 0 1.25rem; font-size: 1.05rem; text-wrap: balance; }
+.publication-status strong { display: block; font-size: 1.25rem; color: var(--pub-ink); }
+.publication-status a { color: var(--accent); }
 .publication-authors {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 1.25rem; color: var(--pub-text); margin: 0 0 .25rem;
@@ -173,6 +176,7 @@ body, button, input, select, textarea, .pub-btn, .demo-switch__btn { font-family
   max-width: 46rem; text-shadow: 0 0 2px #000, 0 1px 6px rgba(0,0,0,.6); pointer-events: none;
 }
 .vhead__info h1 { margin: 0; font-size: 3rem; font-weight: 700; letter-spacing: .02em; line-height: 1.1; }
+.vhead__venue { font-size: .5em; color: var(--fig6-c); }
 .vhead__info h2 { margin: .35rem 0 0; font-size: 1.35rem; font-weight: 400; line-height: 1.3; }
 .vhead__cap { margin: .9rem 0 0; font-size: .95rem; line-height: 1.45; color: rgba(255,255,255,.9); }
 .vhead__cap[hidden] { display: none; }
